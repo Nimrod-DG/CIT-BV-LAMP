@@ -1,3 +1,4 @@
 static/images/quantum_plot*
 venv/
 recursive_search.ipynb
+flask_session/
